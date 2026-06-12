@@ -1,0 +1,17 @@
+body {
+  background-color: #f5f7fa;
+}
+
+.card {
+  border: 0;
+}
+
+.busca {
+  max-width: 260px;
+}
+
+@media (max-width: 575.98px) {
+  .busca {
+    max-width: none;
+  }
+}
